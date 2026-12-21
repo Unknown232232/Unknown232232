@@ -100,8 +100,8 @@ Gerade bin ich voll darauf fokussiert, die Grundlagen der Softwareentwicklung ri
   <img src="https://api.accredible.com/v1/credentials/vmfqkpqs/artifact/badge" alt="Agents and Workflows – OpenAI Academy" width="140" />
 </a>
 
-* **AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)[cite: 10]
-* **Applied AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)[cite: 11]
+* **AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)
+* **Applied AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)
 * **Agents and Workflows** – OpenAI Academy (21.12.2026 – 21.06.2027)
 
 ---
