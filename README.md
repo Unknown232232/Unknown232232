@@ -94,7 +94,7 @@ Gerade bin ich voll darauf fokussiert, die Grundlagen der Softwareentwicklung ri
   <img src="https://api.accredible.com/v1/credentials/x3o3k27a/artifact/badge" alt="AI Foundations – OpenAI Academy" width="140" />
 </a>
 
-**AI Foundations** – OpenAI Academy · Ausgestellt am 21.12.2026 · Gültig bis 21.06.2027[cite: 10]
+**AI Foundations** – OpenAI Academy · Ausgestellt am 21.12.2026 · Gültig bis 21.06.2027
 
 ---
 
