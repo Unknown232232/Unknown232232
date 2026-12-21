@@ -96,9 +96,13 @@ Gerade bin ich voll darauf fokussiert, die Grundlagen der Softwareentwicklung ri
 <a href="https://www.credential.net/d6590bf6-0412-432e-8b87-f9dc66de0edf" target="_blank" rel="noopener noreferrer">
   <img src="https://api.accredible.com/v1/credentials/zx2p7rcp/artifact/badge" alt="Applied AI Foundations – OpenAI Academy" width="140" />
 </a>
+<a href="https://www.credential.net/8edcb506-b1b6-440d-87e0-ca70fe90d5d6" target="_blank" rel="noopener noreferrer">
+  <img src="https://api.accredible.com/v1/credentials/vmfqkpqs/artifact/badge" alt="Agents and Workflows – OpenAI Academy" width="140" />
+</a>
 
-* **AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)
-* **Applied AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)
+* **AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)[cite: 10]
+* **Applied AI Foundations** – OpenAI Academy (21.12.2026 – 21.06.2027)[cite: 11]
+* **Agents and Workflows** – OpenAI Academy (21.12.2026 – 21.06.2027)
 
 ---
 
